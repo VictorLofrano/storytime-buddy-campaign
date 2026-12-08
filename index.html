@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Storytime Buddy</title>
+<meta name="description" content="Storytime Buddy: a safe, voice-first storytelling app where the child is the author. A Fontys ICT student project.">
+<meta property="og:title" content="Storytime Buddy">
+<meta property="og:description" content="Every child has a story. We help them tell it safely.">
+<meta name="theme-color" content="#FFF5F8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%238300D1'/%3E%3Cpath d='M8 9h7v14H8zM17 9h7v14h-7z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Poppins:wght@500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ===== A. HEADER ===== -->
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#top">Storytime Buddy</a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#problem">The problem</a></li>
+    <li><a href="#research">What we learned</a></li>
+    <li><a href="#try">Try it</a></li>
+    <li><a href="#safety">Safety</a></li>
+    <li><button id="theme" type="button" aria-label="Switch light or dark theme">Dark</button></li>
+  </ul></nav>
+  <div id="bar"></div>
+</div></header>
+
+<main id="top" class="wrap">
+  <i class="blob b1"></i><i class="blob b2"></i><i class="blob b3"></i>
+
+  <!-- ===== B. HERO: tablet shows real prototype screens ===== -->
+  <div class="hero" id="how">
+    <div>
+      <span class="tag">Fontys ICT student project</span>
+      <h1 id="h1">Every child has a story. We help them tell it safely.</h1>
+      <p class="lead">Children speak or type in Dutch or English, get optional AI ideas, draw their scenes and build their own illustrated books. The child is the author.</p>
+      <div class="pills"><span>Ages 6 to 10</span><span>Dutch and English</span><span>iPad and web</span><span>Nickname only</span></div>
+      <div class="btns">
+        <a class="btn" href="#try">Watch the walkthrough</a>
+        <a class="btn alt" href="#safety">How we keep it safe</a>
+      </div>
+    </div>
+    <div>
+      <div class="tablet" role="group" aria-label="Screens from the Storytime Buddy prototype">
+        <div class="glass" id="heroGlass">
+          <img class="on" src="img/s1-talk.png" alt="Prototype screen: What happens first? Press to talk or Type my story, with an EN and NL switch." width="640" height="447">
+          <img src="img/s2-ideas.png" alt="Prototype screen: Pick an idea. Or don't! Three ideas, each marked AI helped, and a No thanks button." width="640" height="447">
+          <img src="img/s4-draw.png" alt="Prototype screen: a drawing canvas with a rabbit, a dragon and a tree, and the button Done, Make my picture." width="640" height="447">
+          <img src="img/s6-saved.png" alt="Prototype screen: Story saved. The book Pip and the Glowing Door is saved on this iPad." width="640" height="447">
+        </div>
+        <div class="cap"><b id="heroCap">Tell: speak or type</b></div>
+      </div>
+      <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+    </div>
+  </div>
+
+  <div class="steps" id="steps">
+    <button class="step s1 on" type="button" data-i="0"><h3>1. Tell</h3><small>Speak or type, EN or NL</small><p>Press to talk or type the story, then review and edit your own words.</p></button>
+    <button class="step s2" type="button" data-i="1"><h3>2. Spark</h3><small>Labelled AI ideas</small><p>Stuck? Tap "Help me" for three short ideas, each marked "AI helped". Or tap "No thanks".</p></button>
+    <button class="step s3" type="button" data-i="2"><h3>3. Draw</h3><small>Make the picture together</small><p>Tag characters and sketch the scene. Then tap "Done, make my picture" for the book art.</p></button>
+    <button class="step s4" type="button" data-i="3"><h3>4. Read</h3><small>Name it and save it</small><p>Read the finished page, give the book a title and save it privately on the device.</p></button>
+  </div>
+
+  <!-- ===== C. THE PROBLEM ===== -->
+  <section class="block" id="problem">
+    <div class="eyebrow rv">Why we made it</div>
+    <h2 class="rv">Stories get stuck before they even start</h2>
+    <p class="intro rv">Children love making up stories out loud. Typing, spelling rules and a blank page stop them.</p>
+    <div class="stats">
+      <div class="stat rv"><b data-n="26">26</b><span>children in a typical Group 5 class</span></div>
+      <div class="stat rv"><b data-n="4">4</b><span>of them struggle heavily with writing</span></div>
+      <div class="stat rv"><b data-n="3">3</b><span>speak another language at home</span></div>
+    </div>
+    <div class="pains">
+      <div class="pain p1 rv"><h3>Red lines hurt</h3><p>Children with dyslexia have rich spoken ideas. Red spelling underlines make them feel "not good enough".</p></div>
+      <div class="pain p2 rv"><h3>The blank page</h3><p>Spelling takes so much effort that children forget their idea. When they don't know what happens next, many simply stop.</p></div>
+      <div class="pain p3 rv"><h3>Watching, not making</h3><p>Parents want children to create something of their own, not only watch videos. And they worry that AI tools take over the thinking or collect names and voices.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== D. WHY WE ARE DIFFERENT ===== -->
+  <section class="block" id="different">
+    <div class="eyebrow rv">What makes it different</div>
+    <h2 class="rv">Built for children's creativity, not for generating text</h2>
+    <p class="intro rv">Many general AI writing and story apps are made for adults. We designed around four things they often skip.</p>
+    <div class="vs">
+      <div class="vs-head"><span></span><span>Many generic AI story apps</span><span>Storytime Buddy</span></div>
+      <div class="vs-row rv"><div class="k">Authorship</div><div class="no">AI writes full paragraphs and hides where it was used.</div><div class="yes">The child says or writes every scene. Optional ideas carry a visible "AI helped" badge.</div></div>
+      <div class="vs-row rv"><div class="k">Accessibility</div><div class="no">Typing-heavy screens with red spelling lines that discourage children.</div><div class="yes">English and Dutch, voice and typing, and an editor with no red lines.</div></div>
+      <div class="vs-row rv"><div class="k">Co-creation</div><div class="no">A passive text box, and characters that change look on every page.</div><div class="yes">A drawing canvas and fixed character tags, so the book stays consistent.</div></div>
+      <div class="vs-row rv"><div class="k">Privacy and trust</div><div class="no">Real names, saved audio files and models trained on user data.</div><div class="yes">Nickname-only profiles, voice deleted straight away, local storage and no AI training on children's data.</div></div>
+    </div>
+  </section>
+
+  <!-- ===== E. RESEARCH ===== -->
+  <section class="block" id="research">
+    <div class="eyebrow rv">How we found out</div>
+    <h2 class="rv">We asked children, parents and a teacher before we built anything</h2>
+    <p class="intro rv">Every main feature answers something we heard in these interviews. Names are left out to protect the people we spoke to.</p>
+    <div class="counts">
+      <div class="count rv"><b data-n="8">8</b><span>interviews</span></div>
+      <div class="count rv"><b data-n="4">4</b><span>children, ages 6 to 11</span></div>
+      <div class="count rv"><b data-n="3">3</b><span>parents</span></div>
+      <div class="count rv"><b data-n="1">1</b><span>primary teacher</span></div>
+    </div>
+    <div class="finds">
+      <article class="find rv"><span class="who">Children</span><p class="learned">They want two or three short ideas, and nobody wants the AI to give away the whole answer.</p><p class="built"><b>What we built</b>"Help me" shows three short ideas, each marked "AI helped", and "No thanks" is always there.</p></article>
+      <article class="find rv"><span class="who">Children</span><p class="learned">Younger children love speaking. Older ones prefer typing and privacy.</p><p class="built"><b>What we built</b>"Press to talk" or "Type my story" on the first screen, with an instant EN / NL switch.</p></article>
+      <article class="find rv"><span class="who">Parents</span><p class="learned">Parents validated instant voice deletion, nickname-only accounts and bilingual Dutch and English.</p><p class="built"><b>What we built</b>Voice deleted right after it becomes text, and profiles with only a nickname and an age band.</p></article>
+      <article class="find rv"><span class="who">Teacher</span><p class="learned">Ages 6 to 10 are the right start. Schools need Chromebook support, class codes, a quiet mode and clear AI labels.</p><p class="built"><b>What we built</b>A prototype that also runs in a web browser and clear "AI helped" labels. Class codes were left out of this version.</p></article>
+    </div>
+    <div class="stds rv"><b>Grounded in:</b><span>UNICEF</span><span>OECD</span><span>CHI 2024</span></div>
+  </section>
+
+  <!-- ===== F. DEMO: real prototype screens as a walkthrough ===== -->
+  <section class="block" id="try">
+    <div class="eyebrow rv">See it working</div>
+    <h2 class="rv">Walk through one story, screen by screen</h2>
+    <p class="intro rv">These are real screens from our iPad prototype, with a made-up story about Pip the rabbit and Luna the dragon. Pick a step to jump to it.</p>
+    <div class="demo">
+      <div>
+        <div class="stage" id="stage">
+          <div class="glass" id="demoGlass">
+            <img class="on" src="img/s1-talk.png" alt="Prototype screen: Press to talk or Type my story." width="640" height="447">
+            <img src="img/s2-ideas.png" alt="Prototype screen: three AI helped ideas and a No thanks button." width="640" height="447">
+            <img src="img/s3-words.png" alt="Prototype screen: Are these your words? with Pip and Luna tagged on the page." width="640" height="447">
+            <img src="img/s4-draw.png" alt="Prototype screen: the drawing canvas." width="640" height="447">
+            <img src="img/s7-oops.png" alt="Prototype screen: Oops, my pencil broke! Your words are still here, with Try again and Keep my words." width="640" height="447">
+            <img src="img/s6-saved.png" alt="Prototype screen: Story saved. Pip and the Glowing Door." width="640" height="447">
+            <i class="tap" id="tap"></i>
+          </div>
+          <div class="say"><p id="say">A child picks Press to talk or Type my story. English and Dutch are one tap away.</p><button class="ctl" id="play" type="button">Pause</button></div>
+          <div class="prog"><i id="prog"></i></div>
+        </div>
+        <p class="note">Real screens from our prototype, played as a walkthrough.</p>
+      </div>
+      <ol class="chap" id="chap">
+        <li class="on" data-i="0">Tell the story</li>
+        <li data-i="1">Get an idea (or say no)</li>
+        <li data-i="2">Check your words</li>
+        <li data-i="3">Draw the scene</li>
+        <li data-i="4">When a picture fails</li>
+        <li data-i="5">Save the book</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== G. SAFETY ===== -->
+  <section class="block" id="safety">
+    <div class="eyebrow rv">Safety and privacy</div>
+    <h2 class="rv">Four checks, and the child's voice is never kept</h2>
+    <p class="intro rv">Every word and picture passes four automatic checks before a child sees it. Blocked content is never repeated back to the child.</p>
+    <div class="pipe" id="pipe">
+      <div class="node on"><i>✓</i><b>1. What they say</b><span>Spoken or typed words are checked.</span></div>
+      <div class="node"><i>✓</i><b>2. AI ideas</b><span>Suggestions are checked before they show.</span></div>
+      <div class="node"><i>✓</i><b>3. Picture prompt</b><span>The instructions for the picture are checked again.</span></div>
+      <div class="node"><i>✓</i><b>4. Finished picture</b><span>The image is checked before it appears.</span></div>
+    </div>
+    <div class="safe">
+      <div class="card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a3 3 0 013 3v5a3 3 0 01-6 0V6a3 3 0 013-3zM6 11a6 6 0 0012 0M12 17v4"/></svg><h3>Voice deleted straight away</h3><p>Audio is removed right after it is turned into text.</p></div>
+      <div class="card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12a4 4 0 100-8 4 4 0 000 8zM4 21a8 8 0 0116 0"/></svg><h3>Minimal data</h3><p>Only a parent email, a child nickname, an age band and the stories.</p></div>
+      <div class="card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11V8a5 5 0 0110 0v3M5 11h14v9H5z"/></svg><h3>Parents say yes first</h3><p>For children under 16, a parent confirms by email and declares they are 18 or older.</p></div>
+      <div class="card rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></svg><h3>AI is always labelled</h3><p>Every AI-made idea or picture carries an "AI helped" badge.</p></div>
+    </div>
+    <div class="oops rv">
+      <div><h3>It never ends on a scary error</h3><p>If a step is blocked or a picture fails, the child sees a calm message and keeps their words. No technical errors, no blame.</p></div>
+      <img src="img/s7-oops.png" alt="Prototype screen: Oops, my pencil broke! Your words are still here. Let's try again, or keep this page with just words." width="640" height="447" loading="lazy">
+    </div>
+  </section>
+
+
+
+  <!-- ===== J. CALL TO ACTION ===== -->
+  <section class="block" id="join">
+    <div class="cta rv">
+      <div><h3>Want to try it yourself?</h3><p>Ask us at our stand and use the prototype on our iPad. Every child has a story, and now they can tell it safely.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Storytime Buddy is a student prototype made at Fontys ICT. It is not a finished product. Screens shown are from the prototype and use a made-up story.</div></footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
